@@ -67,8 +67,8 @@ All virtual machines were connected through a VirtualBox NAT Network to allow co
 | Hostname      | IP Address  | Role              |
 | ------------- | ----------- | ----------------- |
 | Ubuntu Server | 10.0.2.6    | Splunk Server     |
-| Windows 10    | [INSERT IP] | Log Source        |
-| Kali Linux    | [INSERT IP] | Attack Simulation |
+| Windows 10    | 10.0.2.15   | Log Source        |
+| Kali Linux    | 10.0.2.5    | Attack Simulation |
 
 ## Network Connectivity Verification
 
@@ -79,7 +79,7 @@ The following tests were performed:
 * Universal Forwarder connectivity validation
 * Log forwarding verification
 
-[INSERT CONNECTIVITY TEST SCREENSHOT HERE]
+<img width="1013" height="788" alt="ping tests" src="https://github.com/user-attachments/assets/bea4b47d-6341-47e7-8fbb-fa58a129b6e7" />
 
 ---
 
@@ -101,10 +101,18 @@ Splunk Enterprise was installed on Ubuntu Server.
 Splunk Web was accessed through:
 
 ```text
-http://<ubuntu-server-ip>:8000
+http://192.168.56.101:8000
 ```
+on host machine.
 
-[INSERT SPLUNK WEB UI SCREENSHOT HERE]
+OR through:
+
+```text
+http://10.0.2.6:8000
+```
+on any of the Virtual Machines.
+
+<img width="1920" height="1032" alt="image" src="https://github.com/user-attachments/assets/8fc0bd3e-2ec3-4811-8283-6506c4feae90" />
 
 ---
 
@@ -127,7 +135,8 @@ Windows Event Logs monitored:
 * System
 * Application
 
-[INSERT UNIVERSAL FORWARDER SCREENSHOT HERE]
+<img width="1153" height="798" alt="image" src="https://github.com/user-attachments/assets/39c3fd1c-535a-4ae6-b227-676b5d14c222" />
+
 
 ---
 
@@ -145,7 +154,7 @@ Configuration Path:
 Settings → Forwarding and Receiving → Configure Receiving
 ```
 
-[INSERT RECEIVING PORT SCREENSHOT HERE]
+<img width="1920" height="1032" alt="image" src="https://github.com/user-attachments/assets/127343bf-2327-4f13-9329-3c2025863785" />
 
 ---
 
@@ -173,7 +182,7 @@ EventCode=4624
 EventCode=4625
 ```
 
-[INSERT LOG COLLECTION SCREENSHOT HERE]
+<img width="1920" height="1032" alt="image" src="https://github.com/user-attachments/assets/cb598ffe-5fbf-493b-b08d-96ad8d44e273" />
 
 ---
 
@@ -198,7 +207,7 @@ Sample Search:
 EventCode=4624
 ```
 
-[INSERT SUCCESSFUL LOGIN SCREENSHOT HERE]
+<img width="1920" height="1032" alt="image" src="https://github.com/user-attachments/assets/24cdf2a7-ddc4-489a-8c4c-f9920e1c0684" />
 
 ---
 
@@ -221,7 +230,7 @@ Sample Search:
 EventCode=4625
 ```
 
-[INSERT FAILED LOGIN SCREENSHOT HERE]
+<img width="1920" height="1032" alt="image" src="https://github.com/user-attachments/assets/d405ca04-00e9-445c-8846-45f33bc18b7d" />
 
 ---
 
@@ -252,7 +261,8 @@ index=*
 | stats count by host
 ```
 
-[INSERT DASHBOARD SCREENSHOT HERE]
+<img width="1920" height="1032" alt="image" src="https://github.com/user-attachments/assets/620c16cd-a220-4987-b9da-51a72bb01640" />
+
 
 ---
 
@@ -276,7 +286,7 @@ Purpose:
 * Port enumeration
 * Network reconnaissance
 
-[INSERT NMAP SCREENSHOT HERE]
+<img width="1012" height="788" alt="nmap" src="https://github.com/user-attachments/assets/881eaea3-be88-4636-b398-3e3e15a29f2a" />
 
 ---
 
@@ -296,7 +306,8 @@ Detection Query:
 EventCode=4625
 ```
 
-[INSERT FAILED LOGIN DETECTION SCREENSHOT HERE]
+<img width="1920" height="1032" alt="image" src="https://github.com/user-attachments/assets/f3dedf49-506d-4c97-a129-9c7b752ec717" />
+
 
 ---
 
@@ -408,6 +419,6 @@ Talha Majeed Khan
 
 Cybersecurity | Security Operations | SIEM | Threat Detection
 
-LinkedIn: [INSERT LINK]
+LinkedIn: https://www.linkedin.com/in/talha-majeed-khan/
 
-GitHub: [INSERT LINK]
+GitHub: https://github.com/T-Kaiba/
